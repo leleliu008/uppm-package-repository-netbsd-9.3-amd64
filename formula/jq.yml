@@ -1,5 +1,5 @@
 summary: A lightweight and flexible command-line JSON processor
-webpage: https://stedolan.github.io/jq
-version: 1.8.0 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2025.07.23/jq-1.8.0-netbsd-9.3-amd64.release.tar.xz 
-bin-sha: bc0b526caf424a33094f03d911319e7962ee39473a29a0e884f38ed83e8931b5
+webpage: https://jqlang.github.io/jq/
+version: 1.8.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/jq-1.8.2-netbsd-9.3-amd64.release.tar.xz
+bin-sha: fe652dd9b26f9f42c59fd217415d0ae2729f45bfb7b80e06868084c5fa0ce63c

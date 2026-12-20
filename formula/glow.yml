@@ -1,5 +1,5 @@
-summary: Render markdown on the CLI
+summary: A terminal based markdown reader
 webpage: https://github.com/charmbracelet/glow
-version: 2.1.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2025.07.23/glow-2.1.1-netbsd-9.3-amd64.release.tar.xz 
-bin-sha: f1efb94817b9c76133b67e2731cc5174d6fca24b062801e91785e4ff9f84a50f
+version: 3.1.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/glow-3.1.0-netbsd-9.3-amd64.release.tar.xz
+bin-sha: 5ebf3cf1eca981cf8e634e0adce82a4554a3cf03ed0d0d8fc66268654bad7170

@@ -1,5 +1,5 @@
-summary: Collection of GNU find, xargs, and locate
+summary: A package of several programs related to finding files
 webpage: https://www.gnu.org/software/findutils
-version: 4.9.0 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2025.07.23/findutils-4.9.0-netbsd-9.3-amd64.release.tar.xz 
-bin-sha: d5508af4bf1ffb561cbcb3a9976291c5ed91ab73e7e24f7af690db6ffb5d7d26
+version: 4.11.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/findutils-4.11.0-netbsd-9.3-amd64.release.tar.xz
+bin-sha: ad636c0e7a751164e22078d3a9e77fb4422eb9d93e5e80dc6bc27c94d10a48a9

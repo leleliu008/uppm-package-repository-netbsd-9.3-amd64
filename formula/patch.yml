@@ -1,5 +1,5 @@
 summary: Apply a diff file to an original
 webpage: https://savannah.gnu.org/projects/patch
-version: 2.7.6 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2025.07.23/patch-2.7.6-netbsd-9.3-amd64.release.tar.xz 
-bin-sha: 2e73a524da0ee5dc727b8f69c7b5587e41960f27b3de0f5b289876477c8489d2
+version: 2.8
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/patch-2.8-netbsd-9.3-amd64.release.tar.xz
+bin-sha: 0fabf7346421c6b541aa59471430e755c620a632461ada3f0bc8c486c3fea5ba

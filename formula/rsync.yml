@@ -1,5 +1,5 @@
-summary: Utility that provides fast incremental file transfer
+summary: A command-line tool for synchronizing files
 webpage: https://rsync.samba.org/
-version: 3.4.1 
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2025.07.23/rsync-3.4.1-netbsd-9.3-amd64.release.tar.xz 
-bin-sha: f8ef6a22c734246a189d4a4551081bd1151628162af760da64799321885b825d
+version: 3.5.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/rsync-3.5.2-netbsd-9.3-amd64.release.tar.xz
+bin-sha: b525a2c0d2a6ce99b19779618f2ff27274d9ec6d0cc766f3fabf59518cf9b68d
