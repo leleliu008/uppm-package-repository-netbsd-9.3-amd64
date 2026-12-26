@@ -1,5 +1,5 @@
 summary: Yacc-compatible Parser generator
 webpage: https://www.gnu.org/software/bison
 version: 3.8.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/bison-3.8.2-netbsd-9.3-amd64.release.tar.xz
-bin-sha: a2b435cb20884e633974eed10abb2c22d991608082f38579177811958d76e9d6
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.26/bison-3.8.2-netbsd-9.3-amd64.release.tar.xz
+bin-sha: b27d2bb00cd0ba76a772d3b825c77768b413ac4384452713744330df18ef6db7

@@ -1,5 +1,5 @@
 summary: A free and open source distributed version control system with speed and efficiency
 webpage: https://git-scm.com/
 version: 2.55.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/git-2.55.0-netbsd-9.3-amd64.release.tar.xz
-bin-sha: 4720bb706f25dab85f3a4fb08bfed86cedbfe5294941d1f938511deec321d2f0
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.26/git-2.55.0-netbsd-9.3-amd64.release.tar.xz
+bin-sha: e7180b666a8032f045ecdda2c14efbc4ee6c546604f0106738a64fa573804855

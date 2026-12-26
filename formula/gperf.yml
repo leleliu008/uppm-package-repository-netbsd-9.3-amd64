@@ -1,5 +1,5 @@
 summary: Perfect hash function generator
 webpage: https://www.gnu.org/software/gperf
 version: 3.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/gperf-3.3-netbsd-9.3-amd64.release.tar.xz
-bin-sha: c90787478bae21fa1652df7d1f84bb7a1d6571d393048912cdc7d90c31108396
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.26/gperf-3.3-netbsd-9.3-amd64.release.tar.xz
+bin-sha: 937a10b234981b58bb08667a96d39336565731f764c112335378c7d33fe99949

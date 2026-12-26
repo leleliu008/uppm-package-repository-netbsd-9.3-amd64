@@ -1,5 +1,5 @@
 summary: A command-line fuzzy finder written in Go
 webpage: https://github.com/junegunn/fzf
 version: 0.76.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/fzf-0.76.0-netbsd-9.3-amd64.release.tar.xz
-bin-sha: f72cf7a0c6a757cd9042502d39c83eef0fe08bd70e211ff2ed50238fc3a05967
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.26/fzf-0.76.0-netbsd-9.3-amd64.release.tar.xz
+bin-sha: bf6b7cd2da0bf2c379ae85e513b63ca97856736671773b92dd12a6cb2e6ad175

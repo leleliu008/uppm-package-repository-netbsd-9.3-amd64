@@ -1,5 +1,5 @@
 summary: GNU File, Shell, and Text utilities
 webpage: https://www.gnu.org/software/coreutils
 version: 9.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.20/coreutils-9.12-netbsd-9.3-amd64.release.tar.xz
-bin-sha: f377be2ead7d56d1865379bdd8eb8f077ae59f78be2a28e85bac663747efaefc
+bin-url: https://github.com/leleliu008/uppm-package-repository-netbsd-9.3-amd64/releases/download/2026.12.26/coreutils-9.12-netbsd-9.3-amd64.release.tar.xz
+bin-sha: dd3b6a3636a10a8cf553fec36a6729db5376e638d990e87682427383ed893c56
